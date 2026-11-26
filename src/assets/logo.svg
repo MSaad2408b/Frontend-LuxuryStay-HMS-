@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 48" fill="none" role="img" aria-label="LuxuryStay">
+  <g fill="currentColor">
+    <path d="M4 38V10h5.2v23.2H22V38H4Z" />
+    <path d="M27.5 10h5.4l6.4 20.2L45.7 10h5.4l-9 28h-5.6l-9-28Z" opacity=".82" />
+  </g>
+  <g fill="#F59E0B">
+    <path d="M52 10h3.6v11.4h.2L63 10h4.4l-7.9 11.8L68 38h-4.6l-6.3-10.4-1.5 2.1V38H52V10Z" />
+    <circle cx="74" cy="34.6" r="2.2" />
+  </g>
+  <text x="52" y="22" font-family="Sora, Inter, sans-serif" font-size="13" font-weight="600" letter-spacing="4.6" fill="currentColor">LUXURYSTAY</text>
+  <text x="53" y="33" font-family="Inter, sans-serif" font-size="6.2" letter-spacing="3.1" fill="currentColor" opacity=".55">HOTEL &amp; RESIDENCES</text>
+</svg>
