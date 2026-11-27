@@ -22,4 +22,10 @@ dist-ssr
 *.ntvs*
 *.njsproj
 *.sln
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
 *.sw?
